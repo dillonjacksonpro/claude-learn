@@ -1,0 +1,6 @@
+1. define agents, task execution graphs, and skills
+2. combine llm with algorithm, like datastructure and ordering
+3. context trees, context minimization, focused agent calls. 
+4. Everything has to be linearized. 
+
+using the docs generate example plans before commiting
